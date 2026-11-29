@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası — NUMI</title>
+<style>:root{--bg:#f7f5fb;--card:#fff;--text:#1d1a26;--muted:#5e5870;--accent:#6b4fd8;--line:#e6e1f0}
+@media (prefers-color-scheme:dark){:root{--bg:#14121b;--card:#1d1a26;--text:#f1eef8;--muted:#b3abc7;
+--accent:#a99af0;--line:#2e2a3b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);
+font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 48px}header{display:flex;justify-content:space-between;
+align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:24px}.brand{font-weight:800;letter-spacing:.12em;
+color:var(--accent);text-decoration:none}nav a,footer a{color:var(--accent)}nav{display:flex;gap:14px;
+flex-wrap:wrap;font-size:15px}h1{font-size:30px;line-height:1.2;margin:0 0 8px}h2{font-size:20px;margin:28px 0 8px}
+.meta{color:var(--muted);font-size:15px;margin:0 0 20px}.card{background:var(--card);border:1px solid var(--line);
+border-radius:16px;padding:20px;margin:16px 0}footer{margin-top:40px;color:var(--muted);font-size:14px;
+border-top:1px solid var(--line);padding-top:16px}a{overflow-wrap:anywhere}</style>
+</head>
+<body>
+<main>
+<header><a class="brand" href="../../tr/">NUMI</a>
+<nav><a href="../../tr/">Bize ulaşın</a><a href="../../tr/privacy/">Gizlilik Politikası</a><a href="../../tr/terms/">Kullanım Koşulları</a><a href="../../tr/delete-account/">Hesabı silme</a><a href="../../privacy/" hreflang="ru">Русский</a></nav></header>
+<h1>Gizlilik Politikası</h1>
+<p class="meta">2026-11-16 tarihli sürüm · geliştirici Alina Kayan</p>
+<h2>1. Giriş</h2>
+<p>Alina Kayan (“Geliştirici”, “biz”) gizliliğinize saygı duyar. Bu Politika NUMI (“Uygulama”) kullanımında verileri nasıl topladığımızı, kullandığımızı, sakladığımızı ve koruduğumuzu açıklar.</p>
+<h2>2. İşlediğimiz veriler</h2>
+<p>Uygulamanın çalışması için gereken verileri işleriz:</p>
+<p>Hesap verileri: ad ve e-posta adresi. Giriş Supabase Auth ile yapılır; parolalar açık metin yerine bcrypt kriptografik özetleri olarak saklanır.</p>
+<p>Pratik verileri: seçilen hedefler, dinleme geçmişi, ilerleme, gün serileri, puanlar ve favoriler.</p>
+<p>Ayarlar: dil, anlatıcı sesi, arka plan sesi, hatırlatma saati ve cihazın saat dilimi.</p>
+<p>Teknik veriler: bildirim için cihaz tanımlayıcısı, giriş oturumu bilgileri ve satın alma durumu.</p>
+<h2>3. Toplamadığımız veriler</h2>
+<p>Uygulama hassas GPS konumu, mikrofon, kamera veya telefon kişilerini istemez.</p>
+<p>Sistem seçicisiyle avatar seçtiğinizde Uygulama yalnızca seçilen görseli alır. Görsel cihazda kalır ve sunucularımıza yüklenmez.</p>
+<p>Banka kartı numaralarını Apple ve Google işler; Geliştirici bu bilgileri almaz.</p>
+<p>Kişisel notlar ve taslaklar cihazda, her hesap için ayrı saklanır ve Geliştiricinin sunucularına gönderilmez.</p>
+<p>Mevcut sürümde reklam ağları, uygulamalar arası takip veya üçüncü taraf davranış analitiği yoktur.</p>
+<h2>4. Verileri kullanma amaçları</h2>
+<p>Hesabınızı oluşturmak ve yönetmek.</p>
+<p>İlerlemeyi kaydetmek ve gün serisi ödüllerini açmak.</p>
+<p>Puan ve geçmişe göre öneriler sunmak.</p>
+<p>Destek sağlamak ve geri bildirimlere yanıt vermek.</p>
+<h2>5. Teknik ortaklar</h2>
+<p>Kişisel verileri satmayız veya kiralamayız. Teknik ortaklar yalnızca ilgili işlevler için gereken verileri işler:</p>
+<p>Supabase: giriş, hesap verileri, ilerleme ve satın alma durumunun saklanması; sunucu işlevleri ve ses kayıtlarının barındırılması.</p>
+<p>Apple APNs ve Google Firebase Cloud Messaging: teknik cihaz tanımlayıcısı ve bildirim metni kullanılarak bildirimlerin iletilmesi.</p>
+<p>Apple App Store ve Google Play: uygulama içi ödemeler ve satın alma durumunun doğrulanması.</p>
+<p>Giriş sistemi adres doğrulama ve parola kurtarma için hizmet e-postaları gönderir. E-posta teslim sağlayıcısı alıcının adresini ve ileti içeriğini alır.</p>
+<h2>6. Saklama ve güvenlik</h2>
+<p>Verileri yetkisiz erişim, kayıp veya değişikliğe karşı korumak için teknik ve idari önlemler uygularız.</p>
+<p>Hesap verileri Uygulama ile Supabase arasında TLS kullanan HTTPS bağlantısıyla aktarılır. Supabase bulut altyapısında saklanan verileri AES-256 ile şifreler.</p>
+<p>Supabase Auth açık parolalar yerine bcrypt parola özetlerini saklar.</p>
+<p>iOS’ta giriş oturumu Keychain’de saklanır. Android’de Android Keystore’da tutulan anahtarla AES-GCM kullanılarak şifrelenir.</p>
+<p>iOS’taki yerel notlar sistemin Data Protection özelliğini kullanır. Bu, Geliştiricinin uçtan uca şifreleme veya notların bulut eşitlemesini sunduğu anlamına gelmez.</p>
+<p>Veritabanı yedekleri ayrı bir depolama alanına aktarılmadan önce AES-256 standardıyla şifrelenir; anahtar yedeklerden ayrı tutulur.</p>
+<p>Hesap verileri hesap var olduğu sürece saklanır. Hesap silinince profil ve ilgili kişisel veriler etkin veritabanından, o hesaba ait yerel notlar ise silme işleminin yapıldığı cihazdan kaldırılır. Kimlikten arındırılmış teknik ve ödeme kayıtları güvenlik ve muhasebe için saklanabilir. Yedekler dönüşümlü olarak kaldırılır; geri yükleme önceki hesap silmelerini dikkate almalıdır.</p>
+<h2>7. Haklarınız</h2>
+<p>Profil → Hesabı sil bölümünden hesabı ve ilgili kişisel bilgileri silebilirsiniz. Hesap silme ücretli aboneliği iptal etmez; Apple ID veya Google hesabı ayarlarından ayrıca iptal edin.</p>
+<p>Sakladığımız verilerin kopyasını veya düzeltilmesini e-postayla isteyebilirsiniz.</p>
+<p>Bu hesap işlevleri ve talepler aracılığıyla verilerinizi yönetebilirsiniz.</p>
+<h2>8. Çocuklar</h2>
+<p>Uygulama 18 yaşını doldurmuş kişiler içindir. Çocukların veya ergenlerin kişisel verilerini bilerek toplamayız. Böyle bir veri alındığını öğrenirsek sileriz.</p>
+<h2>9. Politika değişiklikleri</h2>
+<p>Politikayı güncelleyebilir, önemli değişiklikleri sürüm tarihini değiştirerek belirtebiliriz. Kullanıma devam etmek güncellenen Politikanın kabulü anlamına gelir.</p>
+<h2>10. İletişim</h2>
+<p>Veri işleme veya haklarınız hakkında sorular için: {support}.</p>
+<footer><p>NUMI, doktor veya psikoterapist yardımının yerini tutmaz. Hayati tehlike durumunda 112&#x27;yi arayın.</p>
+<p>© Alina Kayan · <a href="mailto:numimeditate@gmail.com">numimeditate@gmail.com</a></p></footer>
+</main>
+</body>
+</html>
